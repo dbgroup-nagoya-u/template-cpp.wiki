@@ -12,5 +12,7 @@
 ## 環境構築
 
 ```bash
-sudo apt update && sudo apt install -y build-essential cmake gdb clang-format clang-tidy ninja-build
+sudo apt update && sudo apt install -y \
+  build-essential cmake ninja-build gdb \
+  clang-format clang-tidy
 ```
