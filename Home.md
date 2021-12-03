@@ -11,8 +11,25 @@
 
 ## 環境構築
 
+### C/C++開発用
+
+一般的なビルド環境に加えて，以下のパッケージを使用しています．
+
+- [Ninja](https://ninja-build.org/)：ビルドの高速化．
+- [clang-format](https://clang.llvm.org/docs/ClangFormat.html)：コードの整形．
+- [clang-tidy](https://clang.llvm.org/extra/clang-tidy/)：コードの静的解析．
+
 ```bash
 sudo apt update && sudo apt install -y \
-  build-essential cmake ninja-build gdb \
-  clang-format clang-tidy
+  build-essential cmake gdb \
+  ninja-build clang-format clang-tidy
+```
+
+### 定義書執筆用
+
+定義書中の図は[PlantUML](https://plantuml.com)で作成する想定のため，JAVAと[Graphviz](https://graphviz.org/)を使用しています．ローカルにすでにJAVAを入れてある場合は，`graphviz`のみインストールしてください．
+
+```bash
+sudo apt update && sudo apt install -y \
+  default-jdk graphviz
 ```
