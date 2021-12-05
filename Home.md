@@ -5,6 +5,7 @@
     - [VS Code拡張のインストール](#vs-code拡張のインストール)
 - [ビルド](#ビルド)
 - [単体テストおよびデバッグ](#単体テストおよびデバッグ)
+- [Linterルールの無効化](#linterルールの無効化)
 
 ## 推奨開発環境
 
@@ -70,3 +71,9 @@ ConfigureなどはVS Codeのコマンドでも実行できますが，下部に�
 ![testing](figures/testing.png)
 
 なお，テストを追加する際は`test/CMakeLists.txt`の末尾に新しく作成したテスト用の`.cpp`ファイルの名前を追加してください．
+
+## Linterルールの無効化
+
+Linterには[clang-tidy](https://clang.llvm.org/extra/clang-tidy/)を使用していますが，特に低レイヤのライブラリを作成するときなど，意図的にルールから外れる書き方をしたいときもあると思います．その際は，ワークスペース直下の`.clang-tidy`内で無効化したいルールを指定してください．よく無効化したくなるルール（生のポインタの使用とかC配列の使用とか）はコメントアウトした状態で残してあります．
+
+また，ある特定の行でのみルールを無効化したい場合は[`NOLINT`による警告の抑制](https://clang.llvm.org/extra/clang-tidy/#suppressing-undesired-diagnostics)を使用してください．サンプルファイル内でもgflagsで用意されているマクロの警告を抑制するために使用しています．なお，リンク先では`NOLINTBEGIN`...`NOLINTEND`によるブロック単位の抑制も紹介されていますが，こちらはclang-tidyのバージョンが古いと使用できないため注意が必要です．
