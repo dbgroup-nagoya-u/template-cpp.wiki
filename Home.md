@@ -1,7 +1,6 @@
 - [推奨開発環境](#推奨開発環境)
 - [環境構築](#環境構築)
     - [C/C++開発用パッケージのインストール](#cc開発用パッケージのインストール)
-    - [定義書執筆用パッケージのインストール](#定義書執筆用パッケージのインストール)
     - [VS Code拡張のインストール](#vs-code拡張のインストール)
 - [ビルド](#ビルド)
 - [単体テストおよびデバッグ](#単体テストおよびデバッグ)
@@ -31,15 +30,6 @@
 sudo apt update && sudo apt install -y \
   build-essential cmake gdb \
   ninja-build clang-format clang-tidy
-```
-
-### 定義書執筆用パッケージのインストール
-
-定義書中の図は[PlantUML](https://plantuml.com)で作成する想定のため，JAVAと[Graphviz](https://graphviz.org/)を使用しています．ローカルにすでにJAVAを入れてある場合は，`graphviz`のみインストールしてください．
-
-```bash
-sudo apt update && sudo apt install -y \
-  default-jdk graphviz
 ```
 
 ### VS Code拡張のインストール
