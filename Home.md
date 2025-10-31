@@ -40,7 +40,7 @@ sudo apt update && sudo apt install -y \
 
 ## ビルド
 
-C/C++で作成したプログラムには[CMake](https://cmake.org/)を使用する設定になっているため，コンパイルはConfigureとBuildの2手順で行います．なお，一度Configureした後はBuildのみでOKです．逆に，CMakeの設定（ `.vscode/cmake-variants.yaml` ）を変更した後はConfigureから再度実行してください．
+C/C++で作成したプログラムには[CMake](https://cmake.org/)を使用する設定になっているため，コンパイルはConfigureとBuildの2手順で行います．なお，一度Configureした後はBuildのみでOKです．ただし，CMakeの設定（ `.vscode/cmake-variants.yaml` ）を変更した後はConfigureから再度実行してください．
 
 ConfigureなどはVS Codeのコマンドでも実行できますが，下部にあるstatus barを利用すると便利でしょう．以下の図に示すボタンを順に押すことでビルドおよび対象プログラムの実行両方が行なえます．なお，設定によってはアイコンのみが表示された状態になりますが，わかりにくいため[ワークスペース設定](https://code.visualstudio.com/docs/configure/settings#_workspace-settings)などで `"cmake.options.statusBarVisibility": "compact"` を指定しておくとよいです．
 
